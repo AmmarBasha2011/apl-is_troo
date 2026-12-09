@@ -1,20 +1,20 @@
 {
-  "name": "is_troo",
-  "package": "is_troo",
-  "version": "1.0.0",
-  "title": "مكتبة is_troo — مكتبة is_troo للغة APL للغة APL",
-  "description": "مكتبة is_troo للغة APL. كلمات عربية للغة APL تلف حزمة is_troo.",
-  "entry": "is_troo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "is_troo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "is_troo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-is_troo"
+ "name": "is_troo",
+ "package": "is_troo",
+ "version": "1.0.0",
+ "title": "مكتبة is_troo للغة APL",
+ "description": "مكتبة is_troo للغة APL. كلمات عربية للغة APL تلف حزمة is_troo.",
+ "entry": "is_troo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "is_troo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "is_troo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-is_troo"
 }
