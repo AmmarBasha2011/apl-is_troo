@@ -3,7 +3,7 @@
  "package": "is_troo",
  "version": "1.0.0",
  "title": "مكتبة is_troo للغة APL",
- "description": "مكتبة is_troo للغة APL. كلمات عربية للغة APL تلف حزمة is_troo.",
+ "description": "تحليل ما إذا كان التعبير صحيحًا منطقيًا بأسماء عربية: تحليل الشيفرة ودرجة صحّتها.",
  "entry": "is_troo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
