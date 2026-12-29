@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة is_troo للغة APL
 
 مكتبة is_troo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `is_troo`.
